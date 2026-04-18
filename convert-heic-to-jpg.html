@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert HEIC to JPG | Image Utility Tools</title>
+    <meta name="description"
+        content="Convert HEIC/HEIF images to JPG, PNG, or WebP with a familiar resize-style interface.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Convert HEIC to JPG</h1>
+        <p>Convert HEIC or HEIF images to JPG, PNG, or WebP using the same interface as the resize tool.</p>
+    </header>
+
+    <div class="container">
+        <div class="ad">Ad Space</div>
+
+        <div class="card">
+            <div id="drop" class="drop-zone" tabindex="0" role="button"
+                aria-label="Drag and drop image or click to upload">
+                Drag &amp; Drop Image or Click to Upload
+            </div>
+
+            <p>Upload a HEIC/HEIF image and convert it to the format you need.</p>
+
+            <label for="fileInput">Choose image</label>
+            <input type="file" id="fileInput" accept="image/*,.heic,.heif">
+
+            <label for="target">Target Size (KB)</label>
+            <input type="number" id="target" value="100" min="1">
+
+            <label for="format">Output format</label>
+
+            <select id="format" class="hidden">
+                <option value="image/jpeg" selected>JPEG</option>
+            </select>
+
+            <label class="checkbox-label">
+                <input type="checkbox" id="exactMode">
+                Exact Size Mode (for strict uploads)
+            </label>
+
+            <p class="hint">Enable Exact Size Mode if you need the output file size to be as close to the target as
+                possible.</p>
+
+            <button type="button" onclick="processImage()">Convert Image</button>
+
+            <div id="loader" class="loader">Processing…</div>
+            <p id="status" aria-live="polite"></p>
+            <p id="fileInfo" class="file-info"></p>
+
+            <img id="preview" class="preview hidden" alt="Resized preview">
+
+            <br>
+            <a id="download" class="button-secondary" download="converted.jpg">Download</a>
+        </div>
+
+        <div class="ad">Ad Space</div>
+
+        <div class="card">
+            <h2>How to use</h2>
+            <ol>
+                <li>Upload a HEIC/HEIF image.</li>
+                <li>Select JPG, PNG, or WebP output.</li>
+                <li>Optionally set a target size.</li>
+                <li>Click Convert and download the result.</li>
+            </ol>
+
+            <h2>Why use this page?</h2>
+            <p>This page is compatible with the resize page layout so it feels consistent across your site.</p>
+        </div>
+        <div class="card">
+            <h3>Other Tools</h3>
+            <a href="convert-image-to-webp.html">Convert Image to WebP</a><br />
+            <a href="convert-jpg-to-png.html">Convert JPG to PNG</a><br />
+            <a href="convert-png-to-jpg.html">Convert PNG to JPG</a><br />
+            <a href="image_resize.html">Resize any image to target size</a><br />
+            <a href="50kb.html">Resize to 50KB</a><br />
+            <a href="100kb.html">Resize to 100KB</a><br />
+            <a href="200kb.html">Resize to 200KB</a><br />
+            <a href="resize-image-for-passport.html">Resize for Passport</a><br />
+            <a href="resize-image-for-visa.html">Resize for Visa</a><br />
+            <a href="resize-image-for-forms.html">Resize for Forms</a><br />
+            <a href="resize-image-for-job-applications.html">Resize for Job Applications</a>      
+        </div>
+    </div>
+
+    <footer class="page-footer">
+        <a href="pages/privacy.html">Privacy</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/contact.html">Contact</a>
+    </footer>
+
+    <script>window.DEFAULT_SIZE = 100;</script>
+    <script src="https://unpkg.com/heic2any@0.0.3/dist/heic2any.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

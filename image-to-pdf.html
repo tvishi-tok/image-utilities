@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Convert Images to PDF Online Free</title>
+    <meta name="description" content="Convert JPG, PNG images to PDF instantly. Free online tool." />
+
+    <!-- Analytics -->
+    <!-- (your existing GA script here) -->
+
+    <!-- AdSense -->
+    <!-- (your existing AdSense script here) -->
+
+    <!-- jsPDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Convert Images to PDF</h1>
+    </header>
+
+    <div class="container">
+        <div class="ad">Ad Space</div>
+        <div class="card">
+
+            <div class="upload-container">
+                <input type="file" id="pdfInput" multiple accept="image/*" hidden>
+
+                <label for="pdfInput" class="upload-btn">
+                    📁 Choose Images
+                </label>
+
+                <p id="fileNames"></p>
+            </div>
+
+            <div class="controls">
+                <label>Quality:</label>
+                <input type="range" id="pdfQuality" min="0.5" max="1" step="0.1" value="0.8">
+            </div>
+
+            <button id="convertPDFBtn">Convert to PDF</button>
+
+            <p id="pdfStatus"></p>
+        </div>
+        <div class="ad">Ad</div>
+
+        <div class="card">
+            <h2>How to use</h2>
+            <ol>
+                <li>Upload your image.</li>
+                <li>Set the target size in KB.</li>
+                <li>Enable Exact Size Mode if needed.</li>
+                <li>Click Resize and download the output.</li>
+            </ol>
+
+            <h2>FAQs</h2>
+            <p><b>Is this free?</b> Yes, completely free.</p>
+            <p><strong>Is my image safe?</strong><br>Yes, images are processed locally in your browser.</p>
+        </div>
+        <div class="card">
+            <h3>Other Tools</h3>
+            <a href="convert-image-to-webp.html">Convert Image to WebP</a><br />
+            <a href="convert-jpg-to-png.html">Convert JPG to PNG</a><br />
+            <a href="convert-png-to-jpg.html">Convert PNG to JPG</a><br />
+            <a href="convert-jpg-to-pdf.html">Convert JPG to PDF</a><br />
+            <a href="50kb.html">Resize to 50KB</a><br />
+            <a href="100kb.html">Resize to 100KB</a><br />
+            <a href="200kb.html">Resize to 200KB</a><br />
+            <a href="resize-image-for-passport.html">Resize for Passport</a><br />
+            <a href="resize-image-for-visa.html">Resize for Visa</a><br />
+            <a href="resize-image-for-forms.html">Resize for Forms</a><br />
+            <a href="resize-image-for-job-applications.html">Resize for Job Applications</a>
+        </div>
+    </div>
+    <!-- Result Ad -->
+    </div>
+      <footer class="page-footer">
+    <a href="pages/privacy.html">Privacy</a>
+    <a href="pages/about.html">About</a>
+    <a href="pages/contact.html">Contact</a>
+  </footer>
+    <script src="app.js"></script>
+</body>
+
+</html>

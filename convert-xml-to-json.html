@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>XML ⇄ JSON Converter Online</title>
+  <meta name="description" content="Convert XML to JSON and JSON to XML instantly. Free online tool." />
+
+  <link rel="stylesheet" href="styles.css" />
+  <style>.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.toolbar button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.toolbar button:hover {
+  background: #3730a3;
+}
+
+.editor-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+textarea {
+  min-height: 300px;
+  padding: 12px;
+  font-family: monospace;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.actions button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #10b981;
+  color: white;
+  cursor: pointer;
+}
+
+#status.success { color: green; }
+#status.error { color: red; }</style>
+</head>
+
+<body>
+    <header>
+        <h1>XML ⇄ JSON Converter</h1>
+        <p>Convert XML to JSON and JSON to XML instantly.</p>
+    </header>
+  <div class="container">
+
+    <!-- Ad -->
+    <div class="ad">Ad</div>
+
+    <div class="toolbar">
+      <button id="autoBtn">Auto Detect</button>
+      <button id="xmlBtn">XML → JSON</button>
+      <button id="jsonBtn">JSON → XML</button>
+      <button id="formatBtn">Format</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+
+    <div class="editor-grid">
+      <textarea id="inputText" placeholder="Paste XML or JSON here..."></textarea>
+      <textarea id="outputText" placeholder="Output..." readonly></textarea>
+    </div>
+
+    <div class="actions">
+      <button id="copyBtn">Copy Output</button>
+      <button id="downloadBtn">Download</button>
+    </div>
+
+    <p id="status"></p>
+
+    <!-- Ad -->
+    <div class="ad">Ad</div>
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>

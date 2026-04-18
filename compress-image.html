@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compress Image Online Free (JPG, PNG, WebP)</title>
+    <meta name="description" content="Compress images online free. Reduce image size without losing quality.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Resize Image</h1>
+        <p>Resize images for forms, job applications, and upload portals.</p>
+    </header>
+
+    <div class="container">
+        <div class="ad">Ad Space</div>
+        <div class="card">
+            <div id="drop" class="drop-zone" tabindex="0" role="button"
+                aria-label="Drag and drop image or click to upload">
+                Drag &amp; Drop Image or Click to Upload
+            </div>
+
+            <p>Resize your image to the target size required by the upload portal.</p>
+
+            <label for="fileInput">Choose image</label>
+            <input type="file" id="fileInput" accept="image/*,.heic,.heif">
+
+            <label for="target">Target Size (KB)</label>
+            <input type="number" id="target" value="50" min="1">
+
+            <label for="format">Output format</label>
+            <select id="format">
+                <option value="image/jpeg">JPEG</option>
+                <option value="image/png">PNG</option>
+                <option value="image/webp">WebP</option>
+            </select>
+
+            <label class="checkbox-label">
+                <input type="checkbox" id="exactMode">
+                Exact Size Mode (for strict uploads)
+            </label>
+
+            <p class="hint">Use Exact Size Mode if your upload is being rejected due to file size.</p>
+
+            <button type="button" onclick="processImage()">Resize Image</button>
+
+            <div id="loader" class="loader">Processing…</div>
+            <p id="status" aria-live="polite"></p>
+            <p id="fileInfo" class="file-info"></p>
+
+            <img id="preview" class="preview hidden" alt="Resized preview"> <br>
+            <a id="download" download="resized.jpg">Download</a>
+        </div>
+
+        <div class="ad">Ad Space</div>
+
+        <div class="card">
+            <h2>How to use</h2>
+            <ol>
+                <li>Upload your image.</li>
+                <li>Set the target size in KB.</li>
+                <li>Enable Exact Size Mode if needed.</li>
+                <li>Click Resize and download the output.</li>
+            </ol>
+
+            <h2>FAQs</h2>
+            <p><strong>Can I get exact file size?</strong><br>Enable Exact Size Mode for best accuracy.</p>
+            <p><strong>Will quality reduce?</strong><br>Yes, compression and scaling may reduce quality to fit the
+                target size.</p>
+            <p><strong>Is my image safe?</strong><br>Yes, images are processed locally in your browser.</p>
+        </div>
+    </div>
+
+    <footer class="page-footer">
+        <a href="pages/privacy.html">Privacy</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/contact.html">Contact</a>
+    </footer>
+
+    <script>window.DEFAULT_SIZE = 50;</script>
+    <script src="https://unpkg.com/heic2any@0.0.3/dist/heic2any.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
